@@ -1,8 +1,0 @@
-{
-  "/_not-found/page": "app/_not-found/page.js",
-  "/page": "app/page.js",
-  "/api/auth/login/route": "app/api/auth/login/route.js",
-  "/api/auth/callback/route": "app/api/auth/callback/route.js",
-  "/webpage/page": "app/webpage/page.js",
-  "/api/invoices/route": "app/api/invoices/route.js"
-}
